@@ -1,0 +1,14 @@
+streamlit
+google-generativeai
+python-dotenv
+Pillow
+PyPDF2
+python-docx
+openpyxl
+pandas
+gtts
+streamlit-mic-recorder
+speechrecognition
+deep-translator
+reportlab
+pyperclip
